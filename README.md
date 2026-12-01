@@ -7,3 +7,7 @@
 <img width="469" height="251" alt="image" src="https://github.com/user-attachments/assets/1bf656e8-9b94-4c2b-95c2-6016172f90c4" />
 
 It uses Finite difference and the Runge-Kutta method for particle advection (one place to another 😊👍).
+
+### Usage
+Simply copy the code into the browser version of Matlab (create a script first).<br/>
+Then press "Run" (The green arrow / Playbutton).
